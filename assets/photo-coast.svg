@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 920">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#df9c6e"/><stop offset=".52" stop-color="#f0ca9d"/><stop offset="1" stop-color="#e7b17c"/></linearGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#697473"/><stop offset="1" stop-color="#263d45"/></linearGradient></defs>
+<rect width="720" height="920" fill="url(#sky)"/><circle cx="454" cy="317" r="100" fill="#ffe4ae" opacity=".8"/><path d="M0 520Q180 492 340 522t380-7v405H0z" fill="url(#sea)"/><path d="M0 677q135-73 237-26t190 8 293-68v329H0z" fill="#35474a"/><path d="M0 811q189-132 342-68t378-88v265H0z" fill="#1e3439"/><g stroke="#f4d0a6" opacity=".42"><path d="M40 601h186M310 627h130M520 577h164M92 728h197"/></g>
+</svg>

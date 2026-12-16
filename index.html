@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f0eee9">
+  <title>Framezero — photographs, held still</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="masthead"><a class="brand" href="./">FRAME<span>ZERO</span></a><p>Photographs, held still.</p><span class="index">SELECTED WORKS · 2020—2025</span></header>
+  <main>
+    <section class="intro"><span class="kicker">FIELD NOTES / VOL. 01</span><h1>Light leaves<br>its own <em>record.</em></h1><p>A study of places, pauses and the edges between them.</p></section>
+    <nav class="filters" aria-label="Filter photographs"><button class="filter active" data-filter="all" type="button">All <span>06</span></button><button class="filter" data-filter="landscape" type="button">Landscapes</button><button class="filter" data-filter="still-life" type="button">Still life</button><button class="filter" data-filter="architecture" type="button">Architecture</button></nav>
+    <section class="gallery" aria-label="Photography gallery">
+      <button class="photo tall" data-category="landscape" data-title="Last light, north shore" data-file="assets/photo-coast.svg"><img src="assets/photo-coast.svg" alt="Amber sunset over an abstract northern coastline"><span>01 / LAST LIGHT, NORTH SHORE</span></button>
+      <button class="photo" data-category="architecture" data-title="Quiet geometry" data-file="assets/photo-arch.svg"><img src="assets/photo-arch.svg" alt="Sculptural concrete arch in warm sunlight"><span>02 / QUIET GEOMETRY</span></button>
+      <button class="photo wide" data-category="still-life" data-title="Things left on the table" data-file="assets/photo-table.svg"><img src="assets/photo-table.svg" alt="A vase and fruit on a sunlit table"><span>03 / THINGS LEFT ON THE TABLE</span></button>
+      <button class="photo" data-category="landscape" data-title="The long way home" data-file="assets/photo-road.svg"><img src="assets/photo-road.svg" alt="A pale road crossing a dark hillside"><span>04 / THE LONG WAY HOME</span></button>
+      <button class="photo tall" data-category="architecture" data-title="A room for weather" data-file="assets/photo-window.svg"><img src="assets/photo-window.svg" alt="Light falling through a tall window"><span>05 / A ROOM FOR WEATHER</span></button>
+      <button class="photo" data-category="still-life" data-title="Blue hour study" data-file="assets/photo-vase.svg"><img src="assets/photo-vase.svg" alt="Glass vase against a deep blue background"><span>06 / BLUE HOUR STUDY</span></button>
+    </section>
+  </main>
+  <footer><span>FRAMEZERO — AN IMAGE ARCHIVE</span><span>Use ← → to browse · Esc to close</span></footer>
+  <dialog id="lightbox" aria-label="Photograph viewer"><button class="close" type="button" aria-label="Close image">×</button><button class="prev" type="button" aria-label="Previous image">←</button><figure><img id="largeImage" alt=""><figcaption id="caption"></figcaption></figure><button class="next" type="button" aria-label="Next image">→</button></dialog>
+</body>
+</html>
